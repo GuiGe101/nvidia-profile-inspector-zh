@@ -13,6 +13,24 @@
 
 ---
 
+## 下载 / 发布包
+
+不想自己编译的话，直接用 [Releases](https://github.com/GuiGe101/nvidia-profile-inspector-zh/releases) 里的 zip。
+
+`nvidia-profile-inspector-zh-v1.0.0.zip`（约 96 KB）内含：
+
+| 文件 | 放进安装目录后 |
+|---|---|
+| `NvidiaProfileInspectorZh.exe` | 同名（已内嵌原程序图标） |
+| `NvidiaProfileInspectorZh.exe.config` | 同名 |
+| `zh-CN.txt` | 同名 |
+| `CustomSettingNames.xml` | 同名（中文说明数据） |
+| `安装说明.txt` | 可留可删 |
+
+> 发布包**不含**上游二进制。请自行下载 NVIDIA Profile Inspector `v3.0.2.1`，再把上面这些文件放进同一个目录。
+
+---
+
 ## 为什么不是"一个汉化好的 exe"
 
 市面上已有的汉化版基本是**改过二进制的 exe**：上游一发新版就作废，出问题也没法判断是程序本身还是汉化的锅。这个项目换了个思路：
