@@ -1,0 +1,28 @@
+NVIDIA Profile Inspector
+------------------------
+Upstream : https://github.com/Orbmu2k/nvidiaProfileInspector
+License  : MIT, Copyright (c) 2016 Orbmu2k
+Version  : 本仓库的中文内容针对 v3.0.2.1 制作
+
+本项目不包含、也不再分发上游的可执行文件（nvidiaProfileInspector.exe）。
+使用前请从上表的上游仓库自行下载，并把本项目的产物放在同一个目录里。
+
+派生数据
+--------
+data/CustomSettingNames.zh.xml
+data/csn_cache.json
+    以上两个文件由上游的 nvidiaProfileInspector/CustomSettingNames.xml
+    与 Reference.xml 合并、翻译而来。结构、设置 ID、取值定义等原始信息
+    版权归 Orbmu2k 及贡献者（MIT）；其中新增的中文文本由本项目提供，
+    同样以 MIT 发布。
+
+    上游贡献者（按上游 Release v3.0.2.1 与程序“关于”对话框）：
+    Orbmu2k、emoose、Warkratos、DarkStarSword、A-M-E-00、cattboy 等。
+
+本项目自有的部分
+----------------
+src/Launcher.cs        运行时界面汉化启动器（不修改上游二进制）
+data/zh-CN.txt         界面词条词典
+tools/                  提取、翻译、构建脚本
+docs/                   文档
+    以上为本项目原创，MIT 许可，版权归本仓库作者。

@@ -1,0 +1,18 @@
+# 构建产物
+*.exe
+*.pdb
+*.ico
+bin/
+obj/
+build/
+
+# 运行期临时文件
+zh-launcher-error.log
+verify.ico
+__pycache__/
+*.pyc
+
+# 语言/编辑器
+.vs/
+.vscode/
+*.user
